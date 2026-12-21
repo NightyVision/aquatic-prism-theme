@@ -1,0 +1,74 @@
+{
+  // Aquatic Prism — Minimalist Pearl & Muted Ruby Dark Glassmorphism Theme (v1.3)
+  // Schema Notes:
+  // - Core seeds (background, foreground, primary, primaryForeground, codeForeground)
+  //   accept opaque 6-digit hex (#RRGGBB) only.
+  // - Extra surface/border/glow seeds accept 8-digit hex with alpha (#RRGGBBAA):
+  //     Sidebar:       rgba(10, 15, 24, 0.55)     -> #0A0F188C (140/255 = 0.5490)
+  //     Chat/Cards:    rgba(10, 15, 24, 0.80)     -> #0A0F18CC (204/255 = 0.8000)
+  //     Active/Focus:  rgba(255, 255, 255, 0.25)  -> #FFFFFF40 (64/255  = 0.2510)
+  //     Hairlines:     rgba(255, 255, 255, 0.12)  -> #FFFFFF1F (31/255  = 0.1216)
+  // - Wallpaper sharpness & overlay:
+  //     assets/aquatic-prism-source.webp is raw 0px zero-blur, zero-darkening original artwork (3482x2160, matched to 1.612 chat pane).
+  //     Home opacity 1.0 = 100% maximum wallpaper brightness (0 theme overlay/scrim).
+  //     Chat opacity 0.35 over #0A0F18 = 0.65 dark overlay (matches Strong-contrast legibility in Default mode; >=6.7:1 white text contrast even over bright highlights).
+  "id": "aquatic-prism",
+  "label": "Aquatic Prism",
+  "mode": "dark",
+  "seeds": {
+    // Core seeds (opaque #RRGGBB; #FFFFFF foreground maximizes derived muted-text contrast, #FDE68A highlights inline code)
+    "background": "#0A0F18",
+    "foreground": "#FFFFFF",
+    "primary": "#F1F5F9",
+    "primaryForeground": "#0A0F18",
+    "codeForeground": "#FDE68A",
+    // Translucent glassmorphism surfaces & subtle white borders/glow (#RRGGBBAA)
+    "sidebar": "#0A0F18B3",
+    "card": "#0A0F18D9",
+    "homeGlow": "#FFFFFF40",
+    "border": "#FFFFFF2E",
+    "cardBorder": "#FFFFFF4D",
+    // Links & semantic status badges (muted ruby red used sparingly for badges/highlights)
+    "link": "#F1F5F9",
+    "success": "#6EE7C8",
+    "warning": "#F3CCA0",
+    "error": "#E05A6D",
+    // Strong-contrast mode overrides (adds 55% veil + deeper frosted surfaces)
+    "sidebarStrong": "#0A0F18CC",
+    "cardStrong": "#0A0F18E6",
+    "borderStrong": "#FFFFFF40",
+    "cardBorderStrong": "#FFFFFF59"
+  },
+  "syntax": {
+    "comment": "#C7D3E3",
+    "punctuation": "#CBD5E1",
+    "property": "#E2E8F0",
+    "deleted": "#E05A6D",
+    "inserted": "#6EE7C8",
+    "tag": "#E05A6D",
+    "constant": "#F1F5F9",
+    "number": "#F3CCA0",
+    "string": "#C6E6D8",
+    "attrName": "#E2E8F0",
+    "builtin": "#F1F5F9",
+    "operator": "#CBD5E1",
+    "variable": "#F4F7FB",
+    "attrValue": "#C6E6D8",
+    "keyword": "#E05A6D",
+    "function": "#F8FAFC",
+    "className": "#FFFFFF",
+    "regex": "#DDD6FE"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/aquatic-prism-source.webp",
+      "rendering": "auto",
+      "opacity": 1.0
+    },
+    "chat": {
+      "src": "assets/aquatic-prism-source.webp",
+      "rendering": "auto",
+      "opacity": 0.35
+    }
+  }
+}

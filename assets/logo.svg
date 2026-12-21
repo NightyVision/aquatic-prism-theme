@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="16" y1="16" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111B2B" />
+      <stop offset="100%" stop-color="#0A0F18" />
+    </linearGradient>
+    <linearGradient id="pearl" x1="28" y1="24" x2="96" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#F1F5F9" />
+      <stop offset="100%" stop-color="#94A3B8" />
+    </linearGradient>
+    <linearGradient id="ruby" x1="64" y1="30" x2="100" y2="98" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EA7B8B" />
+      <stop offset="100%" stop-color="#E05A6D" />
+    </linearGradient>
+  </defs>
+  <!-- Outer rounded glass tile with rgba(255, 255, 255, 0.25) border -->
+  <rect x="14" y="14" width="100" height="100" rx="24" fill="url(#bg)" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="2.5" />
+  <!-- Subtle inner glass highlight -->
+  <rect x="18" y="18" width="92" height="92" rx="20" fill="none" stroke="#F1F5F9" stroke-opacity="0.14" stroke-width="1" />
+  <!-- Left pearl silver-white prism facet -->
+  <polygon points="64,26 32,88 64,98" fill="url(#pearl)" fill-opacity="0.90" />
+  <!-- Right sparing muted ruby prism facet -->
+  <polygon points="64,26 96,88 64,98" fill="url(#ruby)" fill-opacity="0.78" />
+  <!-- Center refractive ridge & top highlight -->
+  <line x1="64" y1="26" x2="64" y2="98" stroke="#F1F5F9" stroke-width="2" stroke-opacity="0.92" />
+  <polygon points="64,26 48,66 64,72 80,66" fill="#FFFFFF" fill-opacity="0.22" />
+</svg>
