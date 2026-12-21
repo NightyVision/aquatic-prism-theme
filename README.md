@@ -11,6 +11,12 @@
 
 ---
 
+## Preview
+
+![Aquatic Prism Home Preview](./docs/preview-home.jpg)
+
+---
+
 ## Highlights
 
 - **High-Readability Dark Glassmorphism**: Tuned for both **Default** and **Strong** contrast modes — chat wallpaper opacity (`0.35` over `#0A0F18`) delivers **6.7:1+ contrast** for `#FFFFFF` prose even over the brightest areas of the artwork (exceeding WCAG AA `4.5:1`), while keeping Home at full brightness (`1.0`).
@@ -119,6 +125,8 @@ aquatic-prism/
 ├── assets/
 │   ├── logo.svg                       # Plugin icon
 │   └── aquatic-prism-source.webp      # 3482×2160 lossless WebP wallpaper (2.91 MiB)
+├── docs/
+│   └── preview-home.jpg               # Theme preview screenshot (Home view)
 └── themes/
     └── aquatic-prism.json             # Theme schema (JSONC)
 ```
