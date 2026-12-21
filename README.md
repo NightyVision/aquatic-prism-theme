@@ -13,6 +13,10 @@
 
 ## Preview
 
+### Home View
+![Aquatic Prism Home Preview](./docs/preview-home.jpg)
+
+### Chat View
 ![Aquatic Prism Chat Preview](./docs/preview-chat.jpg)
 
 ---
@@ -126,6 +130,7 @@ aquatic-prism/
 │   ├── logo.svg                       # Plugin icon
 │   └── aquatic-prism-source.webp      # 3482×2160 lossless WebP wallpaper (2.91 MiB)
 ├── docs/
+│   ├── preview-home.jpg               # Theme preview screenshot (Home view)
 │   └── preview-chat.jpg               # Theme preview screenshot (Chat view)
 └── themes/
     └── aquatic-prism.json             # Theme schema (JSONC)
